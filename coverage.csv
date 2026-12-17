@@ -1,0 +1,13 @@
+search,folder,data,sample,test,result,limit_or_power,date,prereg
+Hephaistos v2 co-motion,hephaistos_v2,WISE+NEOWISE positions 2010-2024,10 Hephaistos M-dwarf candidates + 15 matched controls each,IR centroid co-moves with star proper motion,no robust fixed contaminant (underpowered; insensitive to hot DOGs),see RESULTS.md,2026-12-09,yes
+Hephaistos v2 image fit,hephaistos_v2/stage2,WISE 2010 W3/W4 single exposures,Hephaistos candidates + 100 fresh controls,two-source PSF fit star vs offset source,B and C off-star; A on-star within 1.3 arcsec (exploratory),false-positive rate 1%,2026-12-09,yes
+IR-only step brightening,irvar,NEOWISE 2014-2024 W1/W2,177404 GCNS stars (112139 test),IR step without optical change,null; 149 flags vs 114 expected; all explained,10% step detectable for 95% of stars,2026-12-10,yes
+Cross-catalogue anomaly census,census,6 published anomaly lists,5240 objects,positional coincidence beyond chance,null; 1 vs 6.2 expected,low power,2026-12-11,yes
+POSS-I-era glints: Earth shadow,glint,APPLAUSE DR4 plates 1949-57,bright Gaia-less point sources,deficit inside GEO umbra,null; R=0.93 (0.75-1.07),post-hoc geometric version,2026-12-11,yes (prereg version failed null check)
+POSS-I-era glints: nuclear tests,glint,APPLAUSE DR4 plates 1949-57,same,excess within 1 day of nuclear tests,null; RR=0.85 (0.70-1.01),excludes RR 1.45,2026-12-11,yes
+Radio archive: SN 1987A ellipsoid,radioarch,Breakthrough Listen public scans GBT+Parkes 2015-2022,all public scans,target on SN 1987A ellipsoid when observed,null; 1 cadence (pointing doubtful); no events,lists 27 crossings 2027-31,2026-12-11,yes
+Radio archive: planet transits,radioarch,Breakthrough Listen public scans,all public scans,observed during planet transit,null; 3 cadences; no events,see limits.csv,2026-12-11,yes
+Literature mining for unexplained objects,litmine,ADS + arXiv full text + GCN,9788 papers,LLM extraction of objects called unexplained,catalogue of 1378 objects; no technosignature lead,precision 73%; control recall 7/8,2026-12-11,yes
+NEO single-kick search,neo_kick,MPC astrometry,1200 NEOs (836 test),one impulsive delta-v vs smooth orbit,null; 14 flags vs 8.4 expected (perm p=0.29); all explained,kick >10 cm/s excluded for 71%,2026-12-10,yes
+Gaia DR4 RVS multi-CCD spikes,gaialaser,Gaia DR4 rvs_transit_description,44112 stars within 50 pc,spike flag (code 62) on >=2 of 3 CCDs,no signal of interest; background-limited (red-dwarf flares),~2-3 per 1000 stars background,2026-12-17,yes
+Gaia DR4 RVS laser lines in Earth-transit-zone stars,gaialaser,Gaia DR4 epoch RVS spectra,1766 ETZ stars,unresolved emission 846-870 nm in single visits,in progress,,2026-12-17,yes

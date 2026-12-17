@@ -1,0 +1,26 @@
+key,resolved,otype,ra,dec,names,n_papers,n_papers_unexpl,n_authors_unexpl,first_year,last_year,last_year_unexpl,category,categories,n_instrumental,example_bibcode,soi
+TYC 3162-665-1,True,*,301.5643860504275,44.45688635254389,KIC 8462852; KIC8462852,9,9,8,2016,2019,2019.0,stellar dimming/variability,stellar dimming/variability,0,2018MNRAS.475.5378B,True
+FRB 20181119D,True,rB,82.994575,33.14794111111111,FRB 121102; FRB 20121102A; FRB121102,6,6,6,2019,2022,2022.0,transient,extragalactic/galaxy; high-energy; radio; transient,0,2022ApJ...925..109L,True
+Granat 1915+105,True,HXB,288.798149,10.945807,GRS 1915+105,5,5,5,2000,2026,2026.0,stellar dimming/variability,high-energy; other; stellar dimming/variability,0,2026MNRAS.548ag556M,True
+V* CK Vul,True,CV*,296.90815722661,27.31160900038,CK Vul,5,5,5,2002,2025,2025.0,stellar dimming/variability,other; stellar dimming/variability; transient,0,2022MNRAS.512.2003S,True
+SN 1987A,True,SN*,83.86661833333334,-69.26975372222222,SN 1987A; SN1987A; SNR 1987A,4,4,4,1988,2021,2021.0,transient,high-energy; spectral peculiarity; transient,0,2015A&A...581A..40U,True
+SN 2018cow,True,SN*,244.00105833333333,22.268083333333333,AT 2018cow; AT2018cow,4,4,4,2019,2021,2021.0,transient,transient,0,2021A&A...649A.163K,True
+name:boyajian'sstar,False,,,,Boyajian’s Star,4,4,3,2016,2023,2023.0,stellar dimming/variability,stellar dimming/variability,0,2016ApJ...829L...3W,True
+IRAS 19312+1950,True,Y*O,293.351037,19.948792,IRAS 19312+1950,3,3,3,2007,2016,2016.0,radio,other; radio; spectral peculiarity; stellar dimming/variability,0,2013ApJ...769...20Y,True
+PSR J1745-3009,True,Rad,266.27083333333337,-30.165,GCRT J1745-3009; GCRT J1745–3009; GCRT J1745−3009,3,3,3,2006,2025,2025.0,radio,radio,0,2025ApJ...990L..49D,True
+* alf Ori,True,s*r,88.792939,7.407064,Betelgeuse,2,2,2,2016,2024,2024.0,stellar dimming/variability,other; stellar dimming/variability,0,2024A&A...690A..99M,True
+* bet Lyr,True,SB*,282.5199797676483,33.36266676977778,β Lyr,2,2,2,2015,2017,2017.0,stellar dimming/variability,stellar dimming/variability,0,2017A&A...602A.109S,True
+* ome CMa,True,Be*,108.70272505556083,-26.77266755672639,omega Canis Majoris; ω CMa,2,2,2,1998,2018,2018.0,stellar dimming/variability,stellar dimming/variability,0,2018MNRAS.479.2214G,True
+2MASS J20564271+4940068,True,BLL,314.17808449418004,49.66850113231,IGR J20569+4940; NVSS J205642+494005,2,2,2,2012,2020,2020.0,radio,extragalactic/galaxy; radio,0,2020NewAR..9001545M,True
+EM* LkHA 190,True,Or*,314.72388972804,44.2578857577,V1057 Cyg,2,2,2,2003,2018,2018.0,stellar dimming/variability,spectral peculiarity; stellar dimming/variability,0,2018ApJ...861..145C,True
+GD 356,True,WD*,250.23811883012002,53.685921397799994,GD 356; GD356,2,2,2,1997,2020,2020.0,spectral peculiarity,spectral peculiarity,0,2020MNRAS.499.2564G,True
+HD 50138,True,Ae*,102.8891624266,-6.96651410357,HD 50138,2,2,2,2015,2019,2019.0,stellar dimming/variability,other; stellar dimming/variability,0,2019MNRAS.485.3112V,True
+HD 54662,True,SB*,107.33437214637001,-10.346565302490001,HD 54662,2,2,2,2018,2019,2019.0,spectral peculiarity,motion/astrometry; spectral peculiarity,0,2019A&A...628A..44F,True
+IRC +10216,True,C*,146.989193,13.278768000000001,IRC +10216,2,2,2,1971,2026,2026.0,IR excess,IR excess; other,0,2026MNRAS.545f2049V,True
+LHA 115-S 18,True,s*b,13.53975416807,-72.6953580604,LHA 115-S 18,2,2,2,2012,2026,2026.0,stellar dimming/variability,stellar dimming/variability,0,2012MNRAS.427L..80T,True
+NAME VVV-WIT-07,True,ev,261.6224093078,-35.68225623488,VVV-WIT-07,2,2,2,2019,2021,2021.0,stellar dimming/variability,stellar dimming/variability,0,2019MNRAS.482.5000S,True
+SN 1961V,True,SN*,40.90175000000001,37.345444444444446,SN 1961V,2,2,2,2002,2019,2019.0,transient,extragalactic/galaxy; transient,0,2002PASP..114..700V,True
+V* RX Cas,True,SB*,46.94061658678,67.5773922482,RX Cas,2,2,2,2010,2017,2017.0,stellar dimming/variability,stellar dimming/variability,0,2010MNRAS.401..418D,True
+V* V Sge,True,CV*,305.06121294177996,21.10289919629,V Sagittae; V Sge,2,2,2,1999,2025,2025.0,radio,radio; stellar dimming/variability,0,2025MNRAS.543.2058H,True
+V* V652 Her,True,pA*,252.01955618917998,13.26178344507,V652 HER; V652 Her,2,2,2,1996,2022,2022.0,stellar dimming/variability,stellar dimming/variability,0,2022MNRAS.509.1940J,True
+name:sun,False,,,,Sun,2,2,2,2021,2025,2025.0,stellar dimming/variability,high-energy; stellar dimming/variability,0,2025ApJ...989L..16A,True

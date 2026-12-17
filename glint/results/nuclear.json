@@ -1,0 +1,21 @@
+{
+ "n_plates": 3304,
+ "in_window": 539,
+ "cand_total": 758513.0,
+ "winsor_cap": 756.0,
+ "RR": 0.850070636007421,
+ "RR_ci95": [
+  0.7005528859462425,
+  1.0143838668141714
+ ],
+ "p_perm_one_sided": 0.644,
+ "reference_RR": 1.45,
+ "above_ground": {
+  "in_window": 534,
+  "RR": 0.8503850417455168
+ },
+ "drop_soviet_date_only": {
+  "in_window": 417,
+  "RR": 0.8421733481685838
+ }
+}

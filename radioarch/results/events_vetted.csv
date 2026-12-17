@@ -1,0 +1,3 @@
+event_id,cadence_id,target,test_kind,tier,telescope,band,FreqMid_MHz,drift_Hz_s,SNR,FileID,verdict,note
+2256,1189.0,HIP114622,tr_conf,possible,GBT,L,1575.246591,0.688787,[24.368659],spliced_blc0001020304050607_guppi_57622_28853_Hip114622_0027.gpuspec.0000.h5,RFI band,GPS L1
+3284,1189.0,HIP114622,tr_conf,possible,GBT,L,1420.5185975,3.319572,[13.736038 13.556692],spliced_blc0001020304050607_guppi_57622_28853_Hip114622_0027.gpuspec.0000.h5,archival recurrence,1 events within 2 kHz toward 1 other targets (e.g. HIP24813)

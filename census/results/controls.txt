@@ -1,0 +1,80 @@
+Control 1: 25 Exotica entries matched to a Kepler target
+    Kepler 444 -> KIC 6278762 rankmed=9995.00 rankmin=906.0
+    Kepler 78 -> KIC 8435766 rankmed=8150.00 rankmin=5104.0
+    KIC 12557548 -> KIC 12557548 rankmed=2498.00 rankmin=1612.0
+    Kepler 22 -> KIC 10593626 rankmed=25731.00 rankmin=4672.0
+    Kepler 18 -> KIC 8644288 rankmed=4276.00 rankmin=2740.0
+    Kepler 16 -> KIC 12644769 rankmed=2156.00 rankmin=918.0
+    Kepler 223 -> KIC 10227020 rankmed=130787.00 rankmin=50987.0
+    RR Lyr -> KIC 7198959 rankmed=56.00 rankmin=54.0
+    CH Cyg -> KIC 11913210 rankmed=71063.00 rankmin=2876.0
+    KOI 54 -> KIC 8112039 rankmed=397.00 rankmin=159.0
+    KIC 8145411 -> KIC 8145411 rankmed=125426.00 rankmin=56640.0
+    Cyg A -> KIC 5568064 rankmed=107777.00 rankmin=87151.0
+    Cyg A -> KIC 5568067 rankmed=133511.50 rankmin=73778.0
+    Kepler 138 -> KIC 7603200 rankmed=19196.00 rankmin=7746.0
+    Kepler 37 -> KIC 8478994 rankmed=8591.00 rankmin=3656.0
+    Kepler 107 -> KIC 10875245 rankmed=60361.00 rankmin=24443.0
+    KOI 1843.03 -> KIC 5080636 rankmed=19760.00 rankmin=7487.0
+    Kepler 51 -> KIC 11773022 rankmed=18676.00 rankmin=7168.0
+    TrES-2 -> KIC 11446443 rankmed=1483.00 rankmin=1284.0
+    KIC 8462852 -> KIC 8462852 rankmed=10032.00 rankmin=1266.0
+    Spikey -> KIC 11606854 rankmed=43719.00 rankmin=311.0
+    KIC 2856960 -> KIC 2856960 rankmed=2599.00 rankmin=1445.0
+    KIC 5520878 -> KIC 5520878 rankmed=296.00 rankmin=232.0
+    KIC 9832227 -> KIC 9832227 rankmed=1727.00 rankmin=1055.0
+    KOI 6705.01 -> KIC 6423922 rankmed=97160.50 rankmin=57122.0
+Control 2: 53 Exotica entries inside a 4FGL-DR4 95% ellipse (all classes)
+    WISE J085510.83-071442.5 -> J0855.4-0714 bcu PKS 0852-07
+    HD 64568 -> J0753.1-2624c  
+    eta Car -> J1045.1-5940 BIN Eta Carinae
+    lambda Boo -> J1417.9+4613 fsrq 4C +46.29
+    Geminga -> J0633.9+1746 PSR PSR J0633+1746
+    Crab pulsar -> J0534.5+2200 PSR PSR J0534+2200
+    PSR B0656+14 -> J0659.7+1416 PSR PSR J0659+1414
+    PSR J0437-4715 -> J0437.2-4715 MSP PSR J0437-4715
+    Cyg X-1 -> J1958.5+3512 hmb Cyg X-1
+    W UMa -> J0944.2+5557 bll NVSS J094441+555752
+    RS Oph -> J1750.3-0644 NOV RS Oph
+    SAX J1808.4-3658 -> J1808.5-3701 psr SAX J1808.4-3658
+    PSR J1023+0038 -> J1023.7+0038 LMB PSR J1023+0038
+    M82 X-1 -> J0955.7+6940 sbg M 82
+    M82 X-2 -> J0955.7+6940 sbg M 82
+    PSR B1259-63 -> J1302.9-6349 HMB PSR B1259-63
+    PSR B1957+20 -> J1959.5+2048 MSP PSR J1959+2048
+    PSR J1417-4402 -> J1417.6-4403 msp PSR J1417-4402
+    PSR J0737-3039 -> J0737.9-3041 MSP PSR J0737-3039A
+    47 Tuc -> J0024.0-7204 glc NGC 104
+    M15 -> J2129.9+1208 glc NGC 7078
+    NGC 6752 -> J1910.8-6001 glc NGC 6752
+    omega Cen -> J1326.6-4729 glc Omega Cen
+    G028.37+00.07 -> J1842.5-0359c unk NVSS J184240-035858
+    Arp 220 -> J1534.7+2331 sbg Arp 220
+    Homunculus nebula -> J1045.1-5940 BIN Eta Carinae
+    Cas A -> J2323.4+5849 snr Cas A
+    Kes 75 -> J1846.4-0258 pwn Kes 75
+    Crab nebula -> J0534.5+2200 PSR PSR J0534+2200
+    PSR B1957+20 bow shock -> J1959.5+2048 MSP PSR J1959+2048
+    Geminga halo -> J0633.9+1746 PSR PSR J0633+1746
+    Cyg X-1 shell -> J1958.5+3512 hmb Cyg X-1
+    Sculptor dSph -> J0059.5-3338 fsrq PKS B0057-338
+    M82 -> J0955.7+6940 sbg M 82
+    NGC 1068 -> J0242.6-0000 sbg NGC 1068
+    Cen A -> J1325.5-4300 RDG Cen A
+    3C 286 -> J1331.0+3032 css 3C 286
+    3C 273 -> J1229.0+0202 FSRQ 3C 273
+    3C 279 -> J1256.1-0547 FSRQ 3C 279
+    TXS 0506+056 -> J0509.4+0542 bll TXS 0506+056
+    OJ 287 -> J0854.8+2006 BLL OJ 287
+    NGC 1275 minihalo -> J0319.8+4130 RDG NGC 1275
+    MSP J0740+6620 -> J0741.0+6618 MSP PSR J0740+6620
+    PSR J0537-6910 -> J0537.8-6909 pwn N 157B
+    PSR J1748-2446ad -> J1748.0-2446 glc Terzan 5
+    NGC 6528 -> J1804.9-3001 glc NGC 6528
+    W49N -> J1910.2+0904c  
+    PSR J1740-5340 -> J1741.1-5341 glc NGC 6397
+    COM 6266B -> J1701.2-3006 glc M 62
+    PSR B0919+06 -> J0922.3+0644 PSR PSR J0922+0638
+    TGSSADR J183304.4-384046 -> J1833.0-3840 MSP PSR J1833-3840
+    43.78+59.3 -> J0955.7+6940 sbg M 82
+    UW CMi -> J0745.6+0107c  

@@ -1,0 +1,88 @@
+## IRAS 19312+1950 4
+   2023A&A...669A.121Q 10 Molecules in the peculiar age-defying source IRAS 19312+1950
+   2026A&A...713A.278G 1 Unveiling the enigma of the Nakashima-Deguchi object (IRAS 19312+1950): A candidate Orion KL analog
+   2025ApJ...981...41F 1 Considerations on the Origin of IRAS 19312+1950 Based on Long-term Maser Observations
+   2026arXiv261212424Y 0 VLA Determination of the SiO Maser Position and Imaging of Thermal SiO Emission toward IRAS 19312+1950
+## GCRT J1745-3009 0
+## HD 54662 3
+   2020MNRAS.494.3937B 10 A new spectroscopic analysis of the massive O + O type binary HD 54662 AB
+   2019BAAA...61...72S 0 Properties of massive stars in Galactic binary systems
+   2026RMxAC..60..135A 0 The own survey: What we can tell about massive binaries after 18 years of systematic observations
+## LHA 115-S 18 2
+   2026nova.pres15005G 0 Water Vapor Around a Sizzling Supergiant: High-Resolution Spectroscopy of B[e] Supergiant LHA 115-S 18
+   2026ApJ..1000L..49A 0 High-resolution Near-Infrared Spectroscopy of the B[e] Supergiant LHA 115-S 18: Discovery of Hot Water Vapor Emission
+## VVV-WIT-07 1
+   2019MNRAS.482.5000S 10 VVV-WIT-07: another Boyajian's star or a Mamajek's object?
+## RX Cas 1
+   2022A&A...666A..51M 6 Cyclic changes in the interacting binary RX Cassiopeiae
+## V652 Her 5
+   2022MNRAS.509.1940J 7 Improved hydrodynamic pulsation models for the pulsating extreme helium star V652 Herculis
+   2024MNRAS.530.1666J 5 EC 19529-4430: SALT identifies the most carbon- and metal-poor extreme helium star
+   2024MNRAS.527.8402K 4 Period variability in the pulsating Extreme Helium stars V652 Her and BX Cir
+   2022MNRAS.515..716J 3 Spectrum synthesis for radially pulsating stars with shocked atmospheres
+   2026MNRAS.551g1626C 0 TESS observations of stochastic low-frequency variability in extreme helium stars
+## omega CMa 4
+   2021ApJ...909..149G 27 A Multi-Observing Technique Study of the Dynamical Evolution of the Viscous Disk around the Be Star ω CMa
+   2023MNRAS.518...30G 4 Angular momentum loss rates in Be stars determined by the viscous decretion disc model
+   2020yCat..19090149G 0 VizieR Online Data Catalog: Be star omega CMa V light curve &amp; polarimetry (Ghoreyshi+, 2021)
+   2020AAS...23622305G 0 Investigating dynamical evolution of the disk for the Be star omega CMa over a range of wavelength with a variety of observational technique
+## HD 50138 6
+   2020A&A...642A.104K 18 Interferometric study on the temporal variability of the brightness distributions of protoplanetary disks
+   2019MNRAS.485.3112V 11 Dust evolution in the circumstellar disc of the unclassified B[e] star HD 50138
+   2020svos.conf..435K 0 Ultraviolet variability of B, Be, and B[e] stars
+   2019AAS...23331705L 0 A Multicolor Study of Polarization Variability in Isolated B[e] Stars HD 45677 and HD 50138
+   2025AAS...24525408B 0 A Long-term Study of Spectroscopic Variability the B[e] Star HD 50138 at Medium and High Resolution
+## GD 356 6
+   2020ApJ...894...19R 42 An Isolated White Dwarf with 317 s Rotation and Magnetic Emission
+   2021MNRAS.503.3743W 22 A test of the planet-star unipolar inductor for magnetic white dwarfs
+   2024A&A...689A.233L 8 Atmospheric heating and magnetism driven by <SUP>22</SUP>Ne distillation in isolated white dwarfs
+   2023MNRAS.525.1097F 7 Discovery of dipolar chromospheres in two white dwarfs
+   2020AAS...23623502R 0 White Dwarf Planets as Unipolar Generators
+## IGR J20569+4940 1
+   2019ApJ...887...32C 8 NuSTAR Observations of the Unidentified INTEGRAL Sources: Constraints on the Galactic Population of HMXBs
+## V Sge 11
+   2022MNRAS.511..553Z 7 Photometric study of the supersoft X-ray source V Sge based on TESS data
+   2023ApJ...944...97Z 6 The Evolution of the Supersoft X-Ray Source WX Cen Dominated by Magnetic Wind
+   2023NewA..10302054Z 2 Long-term photometric behavior and orbital period variations in the supersoft X-ray source V617 Sgr
+   2022AcA....72...21S 2 On the Orbital Period and Models of V Sge
+   2024PASJ...76.1002I 1 Long-term spectral variations of V Sagittae: Two spectroscopic states with red- or blue-shifted emission wings of H I and He II
+## beta Lyr long cycle 4
+   2021A&A...653A..89M 10 Model for the long and orbital brightness variability of the β Lyrae type binary OGLE-BLG-ECL-157529
+   2019MNRAS.487.4169M 9 On the long-cycle variability of the Algol OGLE-LMC-DPV-065 and its stellar, orbital, and disc parameters
+   2020A&A...641A..91M 7 Long photometric cycle and disk evolution in the β Lyrae-type binary OGLE-BLG-ECL-157529
+   2022Galax..10...15M 4 Accretion Disks and Long Cycles in β Lyrae-Type Binaries
+## GRS 1915+105 56
+   2025NSRev..12af496L 124 Ultrahigh-Energy Gamma-ray Emission Associated with Black Hole-Jet Systems
+   2020ApJ...904...30M 66 An Obscured, Seyfert 2-like State of the Stellar-mass Black Hole GRS 1915+105 Caused by Failed Disk Winds
+   2020MNRAS.494.1375Z 65 A systematic analysis of the phase lags associated with the type-C quasi-periodic oscillation in GRS 1915+105
+   2022MNRAS.513.4196G 58 The evolving properties of the corona of GRS 1915+105: a spectral-timing perspective through variable-Comptonization modelling
+   2022MNRAS.511..255N 55 Phase-resolved spectroscopy of a quasi-periodic oscillation in the black hole X-ray binary GRS 1915+105 with NICER and NuSTAR
+## SN 1961V 4
+   2025A&A...700A.253S 19 Supernovae from stellar mergers and accretors of binary mass transfer: Implications for Type IIP, 1987A-like and interacting supernovae
+   2022ApJ...938...57W 18 SN 1961V: A Pulsational Pair-instability Supernova
+   2019MNRAS.489.1986P 3 Deep late-time observations of the supernova impostors SN 1954J and SN 1961V
+   2019AAS...23345604P 0 Deep Late-Time Observations of the Supernova Impostors SN 1954J and SN 1961V
+## Sun GeV asymmetry 15
+   2020PhRvD.102f3028I 130 Neutron stars: New constraints on asymmetric dark matter
+   2026Symm...18.1777N 57 Dark Matter as the Z<SUB>2</SUB> Partner of the Standard Model Higgs Boson
+   2024ApJ...962...52A 11 Yet Another Sunshine Mystery: Unexpected Asymmetry in GeV Emission from the Solar Disk
+   2025PhRvD.112j3030L 9 First observations of solar halo gamma rays over a full solar cycle
+   2023A&A...679A.150N 8 Transient and asymmetric dust structures in the TeV-bright nova RS Oph revealed by spectropolarimetry
+## V1057 Cyg 13
+   2021ApJ...917...80S 35 A Study of the Photometric and Spectroscopic Variations of the Prototypical FU Orionis-type Star V1057 Cyg
+   2024ApJ...975..170C 16 Complex Organics Surrounding the FU Ori─type Object V1057 Cyg Indicative of Sublimated Ices
+   2022AJ....163..115H 13 LkHα 225 (V1318 Cyg) South in Outburst
+   2025A&A...694A.329S 3 Molecular inventory of the environment of a young eruptive star: Case study of the classical FU Orionis star V1057 Cyg
+   2025PASP..137j4204R 1 Seeking Kinematic Association of Known FU Orionis Stars with Young Clusters in Cygnus
+## IRC +10216 2026 131
+   2021A&A...645A..37T 156 Yebes 40 m radio telescope and the broad band Nanocosmos receivers at 7 mm and 3 mm for line surveys
+   2024A&A...682A.109M 146 The UMIST Database for Astrochemistry 2022
+   2020A&A...642L...8C 95 Discovery of HC<SUB>4</SUB>NC in TMC-1: A study of the isomers of HC<SUB>3</SUB>N, HC<SUB>5</SUB>N, and HC<SUB>7</SUB>N
+   2019A&A...630L...2C 80 Discovery of two new magnesium-bearing species in IRC+10216: MgC<SUB>3</SUB>N and MgC<SUB>4</SUB>H
+   2020A&A...641L...9C 69 Interstellar nitrile anions: Detection of C<SUB>3</SUB>N<SUP>-</SUP> and C<SUB>5</SUB>N<SUP>-</SUP> in TMC-1
+## CK Vul 18
+   2021A&A...646A...1K 42 Molecular remnant of Nova 1670 (CK Vulpeculae). II. A three-dimensional view of the gas distribution and velocity field
+   2020A&A...644A..59K 33 Molecular remnant of Nova 1670 (CK Vulpeculae). I. Properties and enigmatic origin of the gas
+   2021ApJ...923..100M 23 Transients from the Cataclysmic Deaths of Cataclysmic Variables
+   2020ApJ...904L..23B 23 Near-infrared Spectroscopy of CK Vulpeculae: Revealing a Remarkably Powerful Blast from the Past
+   2023A&A...672A.196K 18 Lithium in red novae and their remnants

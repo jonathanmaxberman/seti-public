@@ -1,0 +1,1436 @@
+{
+ "stars_with_data": {
+  "tuning": 4542,
+  "confirmatory": 39570
+ },
+ "stars_without_flag_rows": 0,
+ "tallies": {
+  "tuning": {
+   "transits": 190015,
+   "single62": 456,
+   "multi62": 11
+  },
+  "confirmatory": {
+   "transits": 1675875,
+   "single62": 4006,
+   "multi62": 47
+  }
+ },
+ "multi62_per_1e4_stars_tuning": 24.22,
+ "background_limited": true,
+ "single62_rate_per_transit": 0.002391352116148326,
+ "hits": [
+  {
+   "source_id": "1583516203942155008",
+   "transit_id": "75855602479559324",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "26.25720999793549",
+   "grvs": "13.244508",
+   "bp_rp": "3.0231838"
+  },
+  {
+   "source_id": "5052388871756430080",
+   "transit_id": "85273399643108836",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "22.851028162974025",
+   "grvs": "12.723861",
+   "bp_rp": "2.9347668"
+  },
+  {
+   "source_id": "2077988676275617408",
+   "transit_id": "22119417823253847",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "37.24187599664151",
+   "grvs": "14.313352",
+   "bp_rp": "3.83068"
+  },
+  {
+   "source_id": "2001525403565823104",
+   "transit_id": "121204303248119010",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "23.750075177649467",
+   "grvs": "12.442914",
+   "bp_rp": "2.9468956"
+  },
+  {
+   "source_id": "1120658539209402496",
+   "transit_id": "102389161714444207",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "21.183291919577304",
+   "grvs": "14.288757",
+   "bp_rp": "3.400114"
+  },
+  {
+   "source_id": "5037053227167460608",
+   "transit_id": "105985022956826982",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    54
+   ],
+   "used": "(false, false, false)",
+   "parallax": "22.142157695593404",
+   "grvs": "11.707497",
+   "bp_rp": "2.5460129"
+  },
+  {
+   "source_id": "2952943539611400832",
+   "transit_id": "81193689505612223",
+   "split": "confirmatory",
+   "codes": [
+    78,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "30.64696595300772",
+   "grvs": "",
+   "bp_rp": "1.6452036"
+  },
+  {
+   "source_id": "1784632308185743616",
+   "transit_id": "121844039169393108",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "23.102863276380884",
+   "grvs": "12.845714",
+   "bp_rp": "2.9313307"
+  },
+  {
+   "source_id": "2198431172852758656",
+   "transit_id": "46467925477868178",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    78,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "26.42115063110284",
+   "grvs": "14.176125",
+   "bp_rp": "-0.17761421"
+  },
+  {
+   "source_id": "429560093266762496",
+   "transit_id": "67195341937886140",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "185.64769978928715",
+   "grvs": "",
+   "bp_rp": "1.2732029"
+  },
+  {
+   "source_id": "3390706260188504320",
+   "transit_id": "65582661805045623",
+   "split": "confirmatory",
+   "codes": [
+    78,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "40.44084890588294",
+   "grvs": "",
+   "bp_rp": "1.1654158"
+  },
+  {
+   "source_id": "5167181527826267648",
+   "transit_id": "119284605810009518",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    0,
+    62
+   ],
+   "used": "(false, true, false)",
+   "parallax": "25.273421384693375",
+   "grvs": "13.070435",
+   "bp_rp": "2.9881344"
+  },
+  {
+   "source_id": "2281333902896842752",
+   "transit_id": "68905255303009504",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "23.08148785611416",
+   "grvs": "12.453572",
+   "bp_rp": "3.036171"
+  },
+  {
+   "source_id": "1664785643836420096",
+   "transit_id": "78319270911203166",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "26.010557041202258",
+   "grvs": "13.055481",
+   "bp_rp": "2.8705292"
+  },
+  {
+   "source_id": "3314312226646863488",
+   "transit_id": "119934089588139936",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "24.587102907262597",
+   "grvs": "",
+   "bp_rp": "2.2203608"
+  },
+  {
+   "source_id": "3314312226646863488",
+   "transit_id": "28471847825589987",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "24.587102907262597",
+   "grvs": "",
+   "bp_rp": "2.2203608"
+  },
+  {
+   "source_id": "3314312226646863488",
+   "transit_id": "28475940096635781",
+   "split": "confirmatory",
+   "codes": [
+    31,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "24.587102907262597",
+   "grvs": "",
+   "bp_rp": "2.2203608"
+  },
+  {
+   "source_id": "2974951501789619712",
+   "transit_id": "73420451860248454",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    78
+   ],
+   "used": "(false, false, false)",
+   "parallax": "31.589236869839723",
+   "grvs": "14.328826",
+   "bp_rp": "4.1163282"
+  },
+  {
+   "source_id": "3137517697572611072",
+   "transit_id": "18072089772611214",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "27.211885569636355",
+   "grvs": "12.00799",
+   "bp_rp": "2.9055824"
+  },
+  {
+   "source_id": "46498282316394496",
+   "transit_id": "68018422135154491",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "22.45387837341279",
+   "grvs": "13.835294",
+   "bp_rp": "3.2557964"
+  },
+  {
+   "source_id": "82490176974706176",
+   "transit_id": "94114971822257062",
+   "split": "tuning",
+   "codes": [
+    30,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "22.079458246302675",
+   "grvs": "13.676725",
+   "bp_rp": "3.1411695"
+  },
+  {
+   "source_id": "5731440346761891968",
+   "transit_id": "95028149460680737",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "24.687535737018486",
+   "grvs": "14.732715",
+   "bp_rp": "3.9424906"
+  },
+  {
+   "source_id": "3366672379112835328",
+   "transit_id": "38855810486789888",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "24.930742411202644",
+   "grvs": "16.771484",
+   "bp_rp": "0.87132645"
+  },
+  {
+   "source_id": "5086024581717191808",
+   "transit_id": "56749495638446230",
+   "split": "confirmatory",
+   "codes": [
+    30,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "29.064062816515765",
+   "grvs": "14.897685",
+   "bp_rp": "4.5338793"
+  },
+  {
+   "source_id": "5599886975960760704",
+   "transit_id": "107337470201324475",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    29
+   ],
+   "used": "(false, false, false)",
+   "parallax": "38.01051662593592",
+   "grvs": "15.200966",
+   "bp_rp": "4.5646553"
+  },
+  {
+   "source_id": "4865762200462624640",
+   "transit_id": "34481798135599786",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    29
+   ],
+   "used": "(false, false, false)",
+   "parallax": "30.368953758320647",
+   "grvs": "12.820808",
+   "bp_rp": "2.9554863"
+  },
+  {
+   "source_id": "4825314363132677504",
+   "transit_id": "90622936731273112",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    0,
+    62
+   ],
+   "used": "(false, true, false)",
+   "parallax": "21.379152039635564",
+   "grvs": "10.873292",
+   "bp_rp": "2.192729"
+  },
+  {
+   "source_id": "3973504219554185344",
+   "transit_id": "123922642159302447",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "31.332061228498667",
+   "grvs": "12.537815",
+   "bp_rp": "2.9559593"
+  },
+  {
+   "source_id": "3856441724806819584",
+   "transit_id": "74636525330133323",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "25.606700382901305",
+   "grvs": "",
+   "bp_rp": ""
+  },
+  {
+   "source_id": "6292217046731055872",
+   "transit_id": "26324638514430264",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    29,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "26.616249674164745",
+   "grvs": "13.517159",
+   "bp_rp": "3.1832266"
+  },
+  {
+   "source_id": "3607891658148007552",
+   "transit_id": "67255773750153809",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    0,
+    62
+   ],
+   "used": "(false, true, false)",
+   "parallax": "24.393576825746823",
+   "grvs": "15.444748",
+   "bp_rp": "4.4773216"
+  },
+  {
+   "source_id": "4041797567026753408",
+   "transit_id": "49443077762511865",
+   "split": "confirmatory",
+   "codes": [
+    31,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "135.63147851849567",
+   "grvs": "",
+   "bp_rp": "1.1795692"
+  },
+  {
+   "source_id": "3709822227199559936",
+   "transit_id": "31074361642763533",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "21.323380532449924",
+   "grvs": "12.969687",
+   "bp_rp": "3.02351"
+  },
+  {
+   "source_id": "3535930614976769408",
+   "transit_id": "116702826685322894",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "23.721050169053964",
+   "grvs": "12.094441",
+   "bp_rp": "2.5684366"
+  },
+  {
+   "source_id": "1183980410284786176",
+   "transit_id": "26064518473507924",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    29
+   ],
+   "used": "(false, false, false)",
+   "parallax": "21.865873176431037",
+   "grvs": "13.547915",
+   "bp_rp": "3.1443434"
+  },
+  {
+   "source_id": "6757793082171355264",
+   "transit_id": "28203490631767719",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "21.434185503875245",
+   "grvs": "",
+   "bp_rp": "0.95526886"
+  },
+  {
+   "source_id": "3159427219099237248",
+   "transit_id": "49007246385936235",
+   "split": "tuning",
+   "codes": [
+    62,
+    0,
+    62
+   ],
+   "used": "(false, true, false)",
+   "parallax": "38.63679458449577",
+   "grvs": "",
+   "bp_rp": "3.4599915"
+  },
+  {
+   "source_id": "4153160811791940352",
+   "transit_id": "28091970281039713",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "20.025201560577322",
+   "grvs": "",
+   "bp_rp": "1.877389"
+  },
+  {
+   "source_id": "5445950537703782784",
+   "transit_id": "115245071714402851",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    54,
+    62
+   ],
+   "used": "(false, true, false)",
+   "parallax": "27.345496660889427",
+   "grvs": "12.4392605",
+   "bp_rp": "3.0852566"
+  },
+  {
+   "source_id": "6038170830687204096",
+   "transit_id": "65456079879067298",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    29,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "29.017748658627912",
+   "grvs": "10.953226",
+   "bp_rp": "2.5781364"
+  },
+  {
+   "source_id": "4254847392350948480",
+   "transit_id": "79210299732419365",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "32.81819463983584",
+   "grvs": "",
+   "bp_rp": "2.0367393"
+  },
+  {
+   "source_id": "4321894992937982720",
+   "transit_id": "73784331122275319",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "20.415475232567616",
+   "grvs": "",
+   "bp_rp": ""
+  },
+  {
+   "source_id": "4603189168664878208",
+   "transit_id": "106238789606196583",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "36.782469948960156",
+   "grvs": "13.725584",
+   "bp_rp": "3.846034"
+  },
+  {
+   "source_id": "5842782219951903488",
+   "transit_id": "46184620656616872",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    94,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "20.372328720260345",
+   "grvs": "11.359284",
+   "bp_rp": "2.450242"
+  },
+  {
+   "source_id": "6081074324168964096",
+   "transit_id": "38905420170192724",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "21.76267382003066",
+   "grvs": "12.670366",
+   "bp_rp": "2.936163"
+  },
+  {
+   "source_id": "5986986880825986048",
+   "transit_id": "99191798055495027",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    94,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "27.299330846297632",
+   "grvs": "14.674967",
+   "bp_rp": "0.43165016"
+  },
+  {
+   "source_id": "5986986880825986048",
+   "transit_id": "96220485881487711",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "27.299330846297632",
+   "grvs": "14.674967",
+   "bp_rp": "0.43165016"
+  },
+  {
+   "source_id": "4158047591228795008",
+   "transit_id": "19630936077255890",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "29.76317171405786",
+   "grvs": "12.689218",
+   "bp_rp": "3.0736513"
+  },
+  {
+   "source_id": "5498169574721251584",
+   "transit_id": "97332882140189974",
+   "split": "tuning",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "25.001049489322966",
+   "grvs": "12.51512",
+   "bp_rp": "2.9587507"
+  },
+  {
+   "source_id": "4426150273128349568",
+   "transit_id": "114608198089865038",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "22.12681786648262",
+   "grvs": "12.770883",
+   "bp_rp": "2.7756386"
+  },
+  {
+   "source_id": "4533661241650218880",
+   "transit_id": "22340092832411738",
+   "split": "confirmatory",
+   "codes": [
+    28,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "25.857824939031392",
+   "grvs": "15.872855",
+   "bp_rp": "4.8426037"
+  },
+  {
+   "source_id": "4606275532163797888",
+   "transit_id": "103806572396172388",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "20.494673493118597",
+   "grvs": "13.16267",
+   "bp_rp": "2.924098"
+  },
+  {
+   "source_id": "6349409999476807552",
+   "transit_id": "115519755396597262",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "34.04065664305654",
+   "grvs": "12.784875",
+   "bp_rp": "3.1646748"
+  },
+  {
+   "source_id": "5799644049485006848",
+   "transit_id": "123566478999439265",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    0
+   ],
+   "used": "(false, false, true)",
+   "parallax": "33.7142490660633",
+   "grvs": "15.624973",
+   "bp_rp": "1.3203163"
+  },
+  {
+   "source_id": "6566959163989362048",
+   "transit_id": "92882599200977787",
+   "split": "confirmatory",
+   "codes": [
+    0,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "22.013346409514185",
+   "grvs": "14.903775",
+   "bp_rp": "3.9176388"
+  },
+  {
+   "source_id": "4768589252585375104",
+   "transit_id": "111232611339093629",
+   "split": "tuning",
+   "codes": [
+    54,
+    62,
+    62
+   ],
+   "used": "(true, false, false)",
+   "parallax": "23.87132475998534",
+   "grvs": "12.970235",
+   "bp_rp": "3.1318398"
+  },
+  {
+   "source_id": "4795998874875662208",
+   "transit_id": "35888151826035881",
+   "split": "confirmatory",
+   "codes": [
+    62,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "304.71413121744195",
+   "grvs": "",
+   "bp_rp": ""
+  },
+  {
+   "source_id": "4920057871348614272",
+   "transit_id": "95411748411950740",
+   "split": "tuning",
+   "codes": [
+    30,
+    62,
+    62
+   ],
+   "used": "(false, false, false)",
+   "parallax": "41.55902403331165",
+   "grvs": "14.965344",
+   "bp_rp": "0.16493797"
+  }
+ ],
+ "excess_single62_stars": [
+  {
+   "source_id": "6025534315360872448",
+   "single62": 2,
+   "transits": 4,
+   "expected": 0.01
+  },
+  {
+   "source_id": "5030658158303816192",
+   "single62": 2,
+   "transits": 14,
+   "expected": 0.03
+  },
+  {
+   "source_id": "3210313648024869376",
+   "single62": 2,
+   "transits": 14,
+   "expected": 0.03
+  },
+  {
+   "source_id": "190802650815160960",
+   "single62": 2,
+   "transits": 14,
+   "expected": 0.03
+  },
+  {
+   "source_id": "2695875380274977280",
+   "single62": 3,
+   "transits": 25,
+   "expected": 0.06
+  },
+  {
+   "source_id": "3425592355389432704",
+   "single62": 2,
+   "transits": 18,
+   "expected": 0.04
+  },
+  {
+   "source_id": "5933586830949423232",
+   "single62": 2,
+   "transits": 15,
+   "expected": 0.04
+  },
+  {
+   "source_id": "311435431617828608",
+   "single62": 4,
+   "transits": 39,
+   "expected": 0.09
+  },
+  {
+   "source_id": "3215491866755418624",
+   "single62": 3,
+   "transits": 35,
+   "expected": 0.08
+  },
+  {
+   "source_id": "1323922779935068160",
+   "single62": 3,
+   "transits": 35,
+   "expected": 0.08
+  },
+  {
+   "source_id": "974375354722176768",
+   "single62": 3,
+   "transits": 38,
+   "expected": 0.09
+  },
+  {
+   "source_id": "3159457077713680384",
+   "single62": 4,
+   "transits": 49,
+   "expected": 0.12
+  },
+  {
+   "source_id": "3150761212049251328",
+   "single62": 3,
+   "transits": 36,
+   "expected": 0.09
+  },
+  {
+   "source_id": "6865395825549689984",
+   "single62": 3,
+   "transits": 36,
+   "expected": 0.09
+  },
+  {
+   "source_id": "1862598815166112384",
+   "single62": 5,
+   "transits": 64,
+   "expected": 0.15
+  },
+  {
+   "source_id": "6810139005788198656",
+   "single62": 3,
+   "transits": 43,
+   "expected": 0.1
+  },
+  {
+   "source_id": "3390022703255507328",
+   "single62": 3,
+   "transits": 42,
+   "expected": 0.1
+  },
+  {
+   "source_id": "4238356985648920960",
+   "single62": 3,
+   "transits": 40,
+   "expected": 0.1
+  },
+  {
+   "source_id": "5106543770792503424",
+   "single62": 3,
+   "transits": 48,
+   "expected": 0.11
+  },
+  {
+   "source_id": "5023062972497022208",
+   "single62": 3,
+   "transits": 48,
+   "expected": 0.11
+  },
+  {
+   "source_id": "5652718166073269888",
+   "single62": 3,
+   "transits": 48,
+   "expected": 0.11
+  },
+  {
+   "source_id": "2316363175123938560",
+   "single62": 3,
+   "transits": 47,
+   "expected": 0.11
+  },
+  {
+   "source_id": "6193555978585056512",
+   "single62": 3,
+   "transits": 48,
+   "expected": 0.11
+  },
+  {
+   "source_id": "4769527685759537280",
+   "single62": 3,
+   "transits": 48,
+   "expected": 0.11
+  },
+  {
+   "source_id": "2876595273240771840",
+   "single62": 3,
+   "transits": 50,
+   "expected": 0.12
+  },
+  {
+   "source_id": "4452506425838294656",
+   "single62": 3,
+   "transits": 49,
+   "expected": 0.12
+  },
+  {
+   "source_id": "6684732424287478656",
+   "single62": 3,
+   "transits": 51,
+   "expected": 0.12
+  },
+  {
+   "source_id": "5028814792699442304",
+   "single62": 3,
+   "transits": 55,
+   "expected": 0.13
+  },
+  {
+   "source_id": "2225047669289410048",
+   "single62": 3,
+   "transits": 55,
+   "expected": 0.13
+  },
+  {
+   "source_id": "2310240437249834496",
+   "single62": 3,
+   "transits": 56,
+   "expected": 0.13
+  },
+  {
+   "source_id": "2948306177526059520",
+   "single62": 3,
+   "transits": 54,
+   "expected": 0.13
+  },
+  {
+   "source_id": "4708663051372519808",
+   "single62": 3,
+   "transits": 54,
+   "expected": 0.13
+  },
+  {
+   "source_id": "5384297381682335744",
+   "single62": 4,
+   "transits": 76,
+   "expected": 0.18
+  },
+  {
+   "source_id": "2715434523901896960",
+   "single62": 3,
+   "transits": 59,
+   "expected": 0.14
+  },
+  {
+   "source_id": "1777754588075326208",
+   "single62": 3,
+   "transits": 60,
+   "expected": 0.14
+  },
+  {
+   "source_id": "2979519903883933824",
+   "single62": 3,
+   "transits": 60,
+   "expected": 0.14
+  },
+  {
+   "source_id": "6213805271919650304",
+   "single62": 3,
+   "transits": 58,
+   "expected": 0.14
+  },
+  {
+   "source_id": "2330124795800629120",
+   "single62": 3,
+   "transits": 64,
+   "expected": 0.15
+  },
+  {
+   "source_id": "6212741494421014912",
+   "single62": 3,
+   "transits": 61,
+   "expected": 0.15
+  },
+  {
+   "source_id": "1862927397342009856",
+   "single62": 3,
+   "transits": 64,
+   "expected": 0.15
+  },
+  {
+   "source_id": "5778248618343169280",
+   "single62": 3,
+   "transits": 63,
+   "expected": 0.15
+  },
+  {
+   "source_id": "1297484232572110848",
+   "single62": 3,
+   "transits": 61,
+   "expected": 0.15
+  },
+  {
+   "source_id": "2955230936111808768",
+   "single62": 3,
+   "transits": 66,
+   "expected": 0.16
+  },
+  {
+   "source_id": "1924871099300481280",
+   "single62": 3,
+   "transits": 66,
+   "expected": 0.16
+  },
+  {
+   "source_id": "5612644575010579200",
+   "single62": 3,
+   "transits": 68,
+   "expected": 0.16
+  },
+  {
+   "source_id": "4504120628412422784",
+   "single62": 3,
+   "transits": 67,
+   "expected": 0.16
+  },
+  {
+   "source_id": "2924574627785542912",
+   "single62": 3,
+   "transits": 74,
+   "expected": 0.18
+  },
+  {
+   "source_id": "1306328429227724032",
+   "single62": 3,
+   "transits": 77,
+   "expected": 0.18
+  },
+  {
+   "source_id": "1859325637763442048",
+   "single62": 3,
+   "transits": 75,
+   "expected": 0.18
+  },
+  {
+   "source_id": "6497468070608984832",
+   "single62": 3,
+   "transits": 76,
+   "expected": 0.18
+  },
+  {
+   "source_id": "5826097337195823744",
+   "single62": 5,
+   "transits": 129,
+   "expected": 0.31
+  }
+ ],
+ "code58_in_non_emission_stars": [
+  {
+   "source_id": "413170910381155456",
+   "transit_id": "92643213294330020",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "2907902355017234304",
+   "transit_id": "35611382019544483",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "4966285394629705344",
+   "transit_id": "99437135913345061",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "2756552552224710912",
+   "transit_id": "51275562919936403",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "2932111573848230912",
+   "transit_id": "35228704201954160",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "1653270694782268160",
+   "transit_id": "122853577636864780",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "3862117335108574848",
+   "transit_id": "84978431884682781",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "5454284595324061312",
+   "transit_id": "31183094302163667",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "3558854607781867392",
+   "transit_id": "35659936242517611",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34648246450021349",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34745078885929364",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34662079709991299",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34772745461986352",
+   "split": "confirmatory",
+   "codes": [
+    31,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34680005253719037",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34707671617168977",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34731245667374494",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34735337995690544",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "39737163700168397",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34758912145908670",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "39733071442366646",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34749171225523593",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34634413137753284",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34666172044599413",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6049069838478958592",
+   "transit_id": "34652338797736775",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6074360981056980992",
+   "transit_id": "29757540917768989",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "5425909086433340544",
+   "transit_id": "52197255841499030",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "5553647083168691456",
+   "transit_id": "85050591630226260",
+   "split": "confirmatory",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "6458847862122657280",
+   "transit_id": "80299711690589198",
+   "split": "confirmatory",
+   "codes": [
+    29,
+    58,
+    58
+   ]
+  },
+  {
+   "source_id": "5500756210191323776",
+   "transit_id": "31167321937208400",
+   "split": "tuning",
+   "codes": [
+    58,
+    58,
+    58
+   ]
+  }
+ ]
+}
