@@ -1,6 +1,6 @@
 # Pre-registration: laser lines in Gaia DR4 RVS spectra of Earth-transit-zone stars (DRAFT 2026-12-17)
 
-Status: draft. It is frozen (SHA-256 in `PREREG_ETZ.sha256`) after the control stars are processed and before any
+Status: FROZEN 2026-12-17. It is frozen (SHA-256 in `PREREG_ETZ.sha256`) after the control stars are processed and before any
 target-star spectrum is downloaded. Target spectra are not fetched before then.
 
 ## Hypothesis and question
@@ -64,3 +64,22 @@ Earth's zenith transmission at its wavelength (standard telluric model, 846–87
 of passing peaks against it. Expected to be nearly flat here: 846–870 nm lies in a clean window between the O₂
 A-band (759–770 nm) and the strong H₂O bands (890–990 nm), with only weak water lines. The tally matters more for
 any future wider-band search; it is recorded here so the method is fixed in advance.
+
+## Threshold, set from the controls on 2026-12-17, before any target spectrum was downloaded
+
+Controls: 295 stars downloaded, 276 processed (19 skipped by `tierB.py`), 10,314 usable spectra
+(`data/controls_tierB.jsonl`). Positive peaks passing criteria 1 and 2: 60 above z = 5. The tail is heavier than the
+negative tail (27 against 4 above z = 6), confirming that the mirrored statistic cannot set the threshold.
+
+Criterion 3 cannot be read straight off the controls: the targets will have about 6 times as many spectra, so T lies
+beyond the largest control peak (z = 15.96). T is therefore set from a fit to the control tail. Rule, fixed now:
+
+- Model: power law above z = 5, N(>z) = r · N_spec · (z/5)^(-α), maximum likelihood on the 60 control peaks:
+  r = 0.005817 per spectrum, α = 4.13 ± 0.53. The power law is used because it is the more conservative of the two
+  models tried (an exponential tail, scale 1.6, gives a lower T).
+- T = 5 · (r · N_target)^(1/α), where N_target = the number of target spectra `tierB.py` processes (counted after the
+  run, before any peak is looked at). For the expected N_target ≈ 66,000, T ≈ 21 (bootstrap 5–95%: 16–30).
+- Also reported, not as passes: target peaks passing 1, 2, 4 with z between the exponential-tail threshold
+  (5 + 1.6 · ln(r · N_target), about 14.5) and T, so a reader can see what a less conservative choice would add.
+- Repeats (same wavelength ±0.05 nm in two or more visits of one star, each passing 1, 2, 4) are reported regardless
+  of T, as stated above; with peaks at z > 6 the control stars (3 same-star pairs in 276 stars, a 0.1 nm window over about 19 nm) give about 0.1 chance repeats among the targets; lower-z repeats are listed with their own chance rate.
