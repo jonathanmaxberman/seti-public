@@ -1,6 +1,6 @@
 # Technosignature searches on public data: what we searched and found (December 2026)
 
-Nine searches for technosignatures in public astronomical archives, each pre-registered before the data were
+Ten searches for technosignatures in public astronomical archives, each pre-registered before the data were
 examined, with code, results and every flagged object's vetting. None found a technosignature. They are published
 so that nobody has to repeat them, and so that a later search can start where these stopped.
 
@@ -24,7 +24,7 @@ checking what has been covered. Two larger ledgers of similar work exist and are
 | `litmine/` | Which objects do authors call "unexplained" or "of unknown nature" and then set aside? | 9,788 ADS papers, arXiv full text and GCN circulars, read by a local LLM with verbatim checks | A catalogue of 1,378 objects (precision 73%). 25 signals of interest: natural candidates and open astrophysics puzzles, no technosignature lead. The quoted sentences are removed from this release; each row keeps its bibcode. |
 | `neo_kick/` | Does any near-Earth asteroid's astrometry fit one sudden velocity change ("kick") better than a smooth orbit? | MPC astrometry of 1,200 NEOs, own orbit fitter (ASSIST) | Null: 14 of 836 test objects passed (8.4 expected, permutation p = 0.29), all explained by one station's data (mostly ZTF) or an edge apparition. Kicks above about 10 cm/s excluded for 71% of objects. |
 | `gaialaser/` tier A | Do any Gaia DR4 RVS visits show spikes in two or more of the three CCD exposures (a steady narrow source, unlike a cosmic ray)? | Gaia DR4 `rvs_transit_description`, 44,112 stars within 50 pc, 1.87 million transits | No signal of interest. Background-limited: 58 multi-CCD spike transits, twice as common on red dwarfs (flares); the one repeat star is a blended emission-line binary. |
-| `gaialaser/` tier B (running) | Unresolved laser lines (846–870 nm) in Gaia DR4 single-visit RVS spectra of the 1,766 Earth-transit-zone stars | Gaia DR4 epoch RVS spectra | In progress; pre-registration `PREREG_ETZ.md` was frozen on 2026-12-17 (hashes in `PREREG_ETZ.sha256`), before the target spectra were downloaded. |
+| `gaialaser/` Earth transit zone | Unresolved laser lines (846–870 nm) in single-visit Gaia DR4 RVS spectra of the 1,766 stars that could see Earth transit | Gaia DR4 epoch RVS spectra, 48,858 visits of 1,711 stars | No signal of interest. One peak passed; it is a corrupted visit (inflated pipeline errors, several spikes). No repeats. Median limit 2 MW through an ideal 10 m transmitter (best 6 kW). |
 
 ## Conventions
 
