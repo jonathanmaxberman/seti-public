@@ -1,0 +1,970 @@
+{
+ "date": "2026-12-25",
+ "queries": [
+  {
+   "query": "full:\"RVS\" AND full:\"laser\" AND full:\"Gaia\"",
+   "numFound": 59,
+   "docs": [
+    {
+     "bibcode": "2026arXiv261207907M",
+     "year": "2026",
+     "title": "Gaia Data Release 4: monitoring the Basic Angle"
+    },
+    {
+     "bibcode": "2026arXiv261223132J",
+     "year": "2026",
+     "title": "The Geometric Structure and Physical Parameters of Two DIB Carrier Molecules: A New Method using Rotational Temperature Variation"
+    },
+    {
+     "bibcode": "2026arXiv261131406F",
+     "year": "2026",
+     "title": "Revisiting TOI-2120 b: Updated mass and radius constraints on a sub-Neptune orbiting an M4 dwarf"
+    },
+    {
+     "bibcode": "2026SPIE14149E..AWB",
+     "year": "2026",
+     "title": "A modular dynamics simulation framework for the pre-assembly validation of balloon-borne telescope control systems"
+    },
+    {
+     "bibcode": "2026arXiv260704916M",
+     "year": "2026",
+     "title": "HRMOS: A High-Resolution Multi-Object Spectrograph for the VLT"
+    },
+    {
+     "bibcode": "2026A&A...709A.117C",
+     "year": "2026",
+     "title": "Discovery of Galactic-centre-ejected star in DESI DR1"
+    },
+    {
+     "bibcode": "2026arXiv260521093V",
+     "year": "2026",
+     "title": "The Search for Technosignatures: a Review of Possibilities"
+    },
+    {
+     "bibcode": "2026arXiv260300699S",
+     "year": "2026",
+     "title": "Deep learning-based astronomical multimodal data fusion: A comprehensive review"
+    },
+    {
+     "bibcode": "2026PhR..1150....1P",
+     "year": "2026",
+     "title": "Space astrometry with Gaia: Advances in understanding our Galaxy"
+    },
+    {
+     "bibcode": "2025ApJS..280...76M",
+     "year": "2025",
+     "title": "Exploring Warm Jupiter Migration Pathways with Eccentricities. I. Catalog of Uniform Keplerian Fits to Radial Velocities of 200 Warm Jupiters"
+    },
+    {
+     "bibcode": "2025A&A...700A..21S",
+     "year": "2025",
+     "title": "Direct imaging discovery of a young giant planet orbiting on Solar System scales"
+    },
+    {
+     "bibcode": "2025PhDT........53G",
+     "year": "2025",
+     "title": "Multiplicity of stellar systems in the solar neighbourhood, wide binaries, and planet-hosting stars"
+    },
+    {
+     "bibcode": "2025Photo..12..199S",
+     "year": "2025",
+     "title": "A Review of Exoplanet Detection Telescopes: Performance Design and Technology Optimization"
+    },
+    {
+     "bibcode": "2024PASJ...76..386K",
+     "year": "2024",
+     "title": "JASMINE: Near-infrared astrometry and time-series photometry science"
+    },
+    {
+     "bibcode": "2024arXiv240305398M",
+     "year": "2024",
+     "title": "The Wide-field Spectroscopic Telescope (WST) Science White Paper"
+    },
+    {
+     "bibcode": "2022SPIE12183E..1SK",
+     "year": "2022",
+     "title": "High spectral-resolution interferometry down to one micron with Asgard/BIFROST at VLTI: science drivers and project overview"
+    },
+    {
+     "bibcode": "2022A&A...662A..59K",
+     "year": "2022",
+     "title": "Lens parameters for Gaia18cbf - a long gravitational microlensing event in the Galactic plane"
+    },
+    {
+     "bibcode": "2021A&ARv..29....6M",
+     "year": "2021",
+     "title": "Astrophotonics: astronomy and modern optics"
+    },
+    {
+     "bibcode": "2021ARA&A..59...59B",
+     "year": "2021",
+     "title": "Microarcsecond Astrometry: Science Highlights from Gaia"
+    },
+    {
+     "bibcode": "2021arXiv210507005L",
+     "year": "2021",
+     "title": "Stellar Activity Manifesting at a One Year Alias Explains Barnard b as a False Positive"
+    },
+    {
+     "bibcode": "2020KFNT...36f..65S",
+     "year": "2020",
+     "title": "The line asymmetry in the spectra of the Sun and solar-type stars"
+    },
+    {
+     "bibcode": "2019moc..conf...53Z",
+     "year": "2019",
+     "title": "Micro- and Nano-Structures for High-End Optics"
+    },
+    {
+     "bibcode": "2019NCimR..42..443C",
+     "year": "2019",
+     "title": "Astrometry in the 21st century. From Hipparchus to Einstein"
+    },
+    {
+     "bibcode": "2019MNRAS.483.5518K",
+     "year": "2019",
+     "title": "A multimessenger study of the Milky Way's stellar disc and bulge with LISA, Gaia, and LSST"
+    },
+    {
+     "bibcode": "2018arXiv181001022M",
+     "year": "2018",
+     "title": "Extremely large telescopes for complex stellar populations around the Galactic centre"
+    },
+    {
+     "bibcode": "2018SSRv..214...90K",
+     "year": "2018",
+     "title": "Impact of Distance Determinations on Galactic Structure. II. Old Tracers"
+    },
+    {
+     "bibcode": "2018A&A...616A...5C",
+     "year": "2018",
+     "title": "Gaia Data Release 2. Gaia Radial Velocity Spectrometer"
+    },
+    {
+     "bibcode": "2018SPIE10706E..21H",
+     "year": "2018",
+     "title": "Surface relief gratings manufactured by lithographic means being a candidate for VLT MOONS instrument's main dispersers"
+    },
+    {
+     "bibcode": "2018ConPh..59..155G",
+     "year": "2018",
+     "title": "Gaia: 3-dimensional census of the Milky Way Galaxy"
+    },
+    {
+     "bibcode": "2018A&G....59a1.10.",
+     "year": "2018",
+     "title": "RAS Awards 2018"
+    },
+    {
+     "bibcode": "2017SPIE10567E..0MC",
+     "year": "2017",
+     "title": "GAIA payload module description"
+    },
+    {
+     "bibcode": "2017SPIE10568E..1JL",
+     "year": "2017",
+     "title": "Piezoelectric actuators for active optics"
+    },
+    {
+     "bibcode": "2017SPIE10564E..0YE",
+     "year": "2017",
+     "title": "The optical alignment of the two GAIA three mirror anastigmatic telescopes"
+    },
+    {
+     "bibcode": "2017SPIE10433E..0LR",
+     "year": "2017",
+     "title": "Next decade in infrared detectors"
+    },
+    {
+     "bibcode": "2017MNRAS.470.1894K",
+     "year": "2017",
+     "title": "Prospects for detection of detached double white dwarf binaries with Gaia, LSST and LISA"
+    },
+    {
+     "bibcode": "2016A&A...595A...3F",
+     "year": "2016",
+     "title": "Gaia Data Release 1. Pre-processing and source list creation"
+    },
+    {
+     "bibcode": "2016A&A...595A...1G",
+     "year": "2016",
+     "title": "The Gaia mission"
+    },
+    {
+     "bibcode": "2016A&A...595A...4L",
+     "year": "2016",
+     "title": "Gaia Data Release 1. Astrometry: one billion positions, two million proper motions and parallaxes"
+    },
+    {
+     "bibcode": "2016SPIE.9911E..07E",
+     "year": "2016",
+     "title": "Gaia challenging performances verification: combination of spacecraft models and test results"
+    },
+    {
+     "bibcode": "2016SPIE.9904E..2DM",
+     "year": "2016",
+     "title": "Gaia: focus, straylight and basic angle"
+    },
+    {
+     "bibcode": "2015arXiv151207147Z",
+     "year": "2015",
+     "title": "IAU Commission 8 Astrometry Transactions Report 2012-2015"
+    },
+    {
+     "bibcode": "2014PASP..126.1102A",
+     "year": "2014",
+     "title": "Improving LSST Photometric Calibration with Gaia Data"
+    },
+    {
+     "bibcode": "2014SPIE.9150E..0AE",
+     "year": "2014",
+     "title": "The commissioning of Gaia"
+    },
+    {
+     "bibcode": "2014SPIE.9143E..0XM",
+     "year": "2014",
+     "title": "Gaia on-board metrology: basic angle and best focus"
+    },
+    {
+     "bibcode": "2014SPIE.9154E..06K",
+     "year": "2014",
+     "title": "The radiation environment at L2 as seen by Gaia"
+    },
+    {
+     "bibcode": "2014arXiv1405.2390F",
+     "year": "2014",
+     "title": "My Struggles with the Block Universe"
+    },
+    {
+     "bibcode": "2014A&A...562A..97D",
+     "year": "2014",
+     "title": "A multi-method approach to radial-velocity measurement for single-object spectra"
+    },
+    {
+     "bibcode": "2014IAUS..298..253V",
+     "year": "2014",
+     "title": "Unveiling the Galaxy with Gaia"
+    },
+    {
+     "bibcode": "2012ApPhA.109..789Z",
+     "year": "2012",
+     "title": "High performance diffraction gratings made by e-beam lithography"
+    },
+    {
+     "bibcode": "2012SPIE.8442E..1PK",
+     "year": "2012",
+     "title": "Gaia's FPA: sampling the sky in silicon"
+    },
+    {
+     "bibcode": "2012SPIE.8450E..2ZZ",
+     "year": "2012",
+     "title": "High-performance dielectric diffraction gratings for space applications"
+    },
+    {
+     "bibcode": "2012PQE....36..342R",
+     "year": "2012",
+     "title": "Progress in focal plane array technologies"
+    },
+    {
+     "bibcode": "2012arXiv1202.2523G",
+     "year": "2012",
+     "title": "Evolutionary Computation in Astronomy and Astrophysics: A Review"
+    },
+    {
+     "bibcode": "2009arXiv0912.0201L",
+     "year": "2009",
+     "title": "LSST Science Book, Version 2.0"
+    },
+    {
+     "bibcode": "2008IJIE...35.1836V",
+     "year": "2008",
+     "title": "Structural vibrations induced by HVI \u2500 Application to the Ga\u00efa spacecraft"
+    },
+    {
+     "bibcode": "2008NaPho...2..659.",
+     "year": "2008",
+     "title": "New tools for applications from astronomy to single-cell biomechanics"
+    },
+    {
+     "bibcode": "2006ESASP.621E..23C",
+     "year": "2006",
+     "title": "Gaia Payload Module Description"
+    },
+    {
+     "bibcode": "2006ITAES..42..421P",
+     "year": "2006",
+     "title": "High-Performance Payload Data Handling System for Gaia"
+    },
+    {
+     "bibcode": "2005NIMPA.547..346A",
+     "year": "2005",
+     "title": "The effect of radiation damage on optical CCDs operating in time-delay integration mode"
+    }
+   ]
+  },
+  {
+   "query": "full:\"RVS\" AND full:\"technosignature\"",
+   "numFound": 1,
+   "docs": [
+    {
+     "bibcode": "2026arXiv260521093V",
+     "year": "2026",
+     "title": "The Search for Technosignatures: a Review of Possibilities"
+    }
+   ]
+  },
+  {
+   "query": "full:\"Gaia\" AND full:\"RVS\" AND (full:\"SETI\" OR full:\"extraterrestrial intelligence\")",
+   "numFound": 7,
+   "docs": [
+    {
+     "bibcode": "2026arXiv261131406F",
+     "year": "2026",
+     "title": "Revisiting TOI-2120 b: Updated mass and radius constraints on a sub-Neptune orbiting an M4 dwarf"
+    },
+    {
+     "bibcode": "2026arXiv260521093V",
+     "year": "2026",
+     "title": "The Search for Technosignatures: a Review of Possibilities"
+    },
+    {
+     "bibcode": "2026PhR..1150....1P",
+     "year": "2026",
+     "title": "Space astrometry with Gaia: Advances in understanding our Galaxy"
+    },
+    {
+     "bibcode": "2024SPIE13094E..55J",
+     "year": "2024",
+     "title": "Enhancing space surveillance through the Unistellar collaborative observation program"
+    },
+    {
+     "bibcode": "2024ApJS..270....8W",
+     "year": "2024",
+     "title": "The Kepler Giant Planet Search. I. A Decade of Kepler Planet-host Radial Velocities from W. M. Keck Observatory"
+    },
+    {
+     "bibcode": "2014IAUS..297..132R",
+     "year": "2014",
+     "title": "Relating Diffuse Interstellar Band Strengths to Line of Sight Properties"
+    },
+    {
+     "bibcode": "2009arXiv0912.0201L",
+     "year": "2009",
+     "title": "LSST Science Book, Version 2.0"
+    }
+   ]
+  },
+  {
+   "query": "full:\"epoch spectra\" AND full:\"Gaia\" AND (full:\"laser\" OR full:\"technosignature\")",
+   "numFound": 52,
+   "docs": [
+    {
+     "bibcode": "2026arXiv261236286K",
+     "year": "2026",
+     "title": "The First Dynamical Masses for Double White Dwarfs"
+    },
+    {
+     "bibcode": "2026ApJ..1012..174L",
+     "year": "2026",
+     "title": "The Search for DB Double White Dwarf Binary Candidates from DESI, SDSS, and LAMOST"
+    },
+    {
+     "bibcode": "2026arXiv261215681M",
+     "year": "2026",
+     "title": "The ESPRESSO Redshift Drift Experiment. II. High-Fidelity Template of QSO J212540.96-171951.32's Lyman-\u03b1 forest"
+    },
+    {
+     "bibcode": "2026arXiv261135579L",
+     "year": "2026",
+     "title": "The Search for DB Double White Dwarf Binary Candidates from DESI, SDSS, and LAMOST"
+    },
+    {
+     "bibcode": "2026arXiv260906805L",
+     "year": "2026",
+     "title": "Multimessenger spectroscopy"
+    },
+    {
+     "bibcode": "2026arXiv260912981G",
+     "year": "2026",
+     "title": "Late-Time Evolution of the Massive Stellar Merger M101 OT2015-1"
+    },
+    {
+     "bibcode": "2026SPIE14147E..2AK",
+     "year": "2026",
+     "title": "The 7-Dimensional Telescope and the 7-Dimensional Sky Survey: status report on final commissioning and survey operation"
+    },
+    {
+     "bibcode": "2026arXiv260715342V",
+     "year": "2026",
+     "title": "Ultraviolet to Infrared Spectroscopy of the Type Ibn SN 2023tsz Suggests a Lower-mass Progenitor"
+    },
+    {
+     "bibcode": "2026AJ....171...80W",
+     "year": "2026",
+     "title": "Keck Observations in the INfrared of Taurus and \u03c1 Oph Exoplanets And Ultracool Dwarfs (KOINTREAU) I: A Planetary-mass Companion and a Disk-obscured Stellar Companion Discovered in Taurus"
+    },
+    {
+     "bibcode": "2026PhR..1150....1P",
+     "year": "2026",
+     "title": "Space astrometry with Gaia: Advances in understanding our Galaxy"
+    },
+    {
+     "bibcode": "2025A&A...704A..89D",
+     "year": "2025",
+     "title": "A low mass, binary-stripped envelope for the Type IIb SN 2024abfo"
+    },
+    {
+     "bibcode": "2025PDU....4901965D",
+     "year": "2025",
+     "title": "The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics"
+    },
+    {
+     "bibcode": "2025A&A...699A.159T",
+     "year": "2025",
+     "title": "The ESPRESSO Redshift Drift Experiment: I. High-resolution spectra of the Lyman-\u03b1 forest of QSO J052915.80-435152.0"
+    },
+    {
+     "bibcode": "2025MNRAS.538..925L",
+     "year": "2025",
+     "title": "Constraints on optical and near-infrared variability in the localization of the long-period radio transient GLEAM-X J1627-52"
+    },
+    {
+     "bibcode": "2024ApJ...976...42J",
+     "year": "2024",
+     "title": "VLT/MUSE Detection of Accretion/Ejection Associated with the Close Stellar Companion in the HT Lup System"
+    },
+    {
+     "bibcode": "2024AJ....168..143R",
+     "year": "2024",
+     "title": "Haro 5-2: A New Pre-main-sequence Quadruple Stellar System"
+    },
+    {
+     "bibcode": "2024MNRAS.534..575E",
+     "year": "2024",
+     "title": "Orbital architectures of planet-hosting binaries - III. Testing mutual inclinations of stellar and planetary orbits in triple-star systems"
+    },
+    {
+     "bibcode": "2024A&A...684A.200G",
+     "year": "2024",
+     "title": "The GRAVITY young stellar object survey. XIII. Tracing the time-variable asymmetric disk structure in the inner AU of the Herbig star HD 98922"
+    },
+    {
+     "bibcode": "2024arXiv240305398M",
+     "year": "2024",
+     "title": "The Wide-field Spectroscopic Telescope (WST) Science White Paper"
+    },
+    {
+     "bibcode": "2024arXiv240310606M",
+     "year": "2024",
+     "title": "Cosmic Inflation: Background dynamics, Quantum fluctuations and Reheating"
+    },
+    {
+     "bibcode": "2024PrPNP.13404083C",
+     "year": "2024",
+     "title": "Binary stars in the new millennium"
+    },
+    {
+     "bibcode": "2023arXiv231016896D",
+     "year": "2023",
+     "title": "Observational Signatures of Supermassive Black Hole Binaries"
+    },
+    {
+     "bibcode": "2023A&A...677A.151E",
+     "year": "2023",
+     "title": "Observational constraints on the origin of the elements. V. NLTE abundance ratios of [Ni/Fe] in Galactic stars and enrichment by sub-Chandrasekhar mass supernovae"
+    },
+    {
+     "bibcode": "2023RAA....23h2001L",
+     "year": "2023",
+     "title": "Type Ia Supernova Explosions in Binary Systems: A Review"
+    },
+    {
+     "bibcode": "2023arXiv230517247A",
+     "year": "2023",
+     "title": "The Araucaria Project: Improving the cosmic distance scale"
+    },
+    {
+     "bibcode": "2023ApJS..264...39R",
+     "year": "2023",
+     "title": "A Systematic Search for Short-period Close White Dwarf Binary Candidates Based on Gaia EDR3 Catalog and Zwicky Transient Facility Data"
+    },
+    {
+     "bibcode": "2022NatAs...6.1203Y",
+     "year": "2022",
+     "title": "A dynamically discovered and characterized non-accreting neutron star-M dwarf binary candidate"
+    },
+    {
+     "bibcode": "2022MNRAS.514.5493D",
+     "year": "2022",
+     "title": "Forecasting cosmic acceleration measurements using the Lyman-\u03b1 forest"
+    },
+    {
+     "bibcode": "2022MNRAS.511.5936K",
+     "year": "2022",
+     "title": "Observationally driven Galactic double white dwarf population for LISA"
+    },
+    {
+     "bibcode": "2021arXiv211115608K",
+     "year": "2021",
+     "title": "Science with the Ultraviolet Explorer (UVEX)"
+    },
+    {
+     "bibcode": "2021A&A...645A.114B",
+     "year": "2021",
+     "title": "Spectroscopy of the helium-rich binary ES Ceti reveals accretion via a disc and evidence of eclipses"
+    },
+    {
+     "bibcode": "2020arXiv201112253A",
+     "year": "2020",
+     "title": "Informing the Cataclysmic Variable Donor Sequence from Gaia DR2 Color-Magnitude and Inferred Variability Metrics"
+    },
+    {
+     "bibcode": "2020AJ....160..164H",
+     "year": "2020",
+     "title": "The Outburst of the Young Star Gaia19bey"
+    },
+    {
+     "bibcode": "2020arXiv200909242M",
+     "year": "2020",
+     "title": "Phase A Science Case for MAVIS -- The Multi-conjugate Adaptive-optics Visible Imager-Spectrograph for the VLT Adaptive Optics Facility"
+    },
+    {
+     "bibcode": "2020ApJ...895...80O",
+     "year": "2020",
+     "title": "Chandra High Energy Transmission Gratings Spectra of V3890 Sgr"
+    },
+    {
+     "bibcode": "2020ApJ...891...45K",
+     "year": "2020",
+     "title": "The First Ultracompact Roche Lobe-Filling Hot Subdwarf Binary"
+    },
+    {
+     "bibcode": "2020arXiv200106683G",
+     "year": "2020",
+     "title": "The Habitable Exoplanet Observatory (HabEx) Mission Concept Study Final Report"
+    },
+    {
+     "bibcode": "2019NewAR..8601525D",
+     "year": "2019",
+     "title": "The quest for dual and binary supermassive black holes: A multi-messenger view"
+    },
+    {
+     "bibcode": "2019A&A...632A..31G",
+     "year": "2019",
+     "title": "The Araucaria project: High-precision orbital parallax and masses of eclipsing binaries from infrared interferometry"
+    },
+    {
+     "bibcode": "2018FrASS...5...31D",
+     "year": "2018",
+     "title": "A multimessenger view of galaxies and quasars from now to mid-century"
+    },
+    {
+     "bibcode": "2018SSRv..214...32C",
+     "year": "2018",
+     "title": "Astronomical Distance Determination in the Space Age. Secondary Distance Indicators"
+    },
+    {
+     "bibcode": "2017arXiv171204222F",
+     "year": "2017",
+     "title": "MAORY science cases white book"
+    },
+    {
+     "bibcode": "2017Sci...358.1559K",
+     "year": "2017",
+     "title": "Illuminating gravitational waves: A concordant picture of photons from a neutron star merger"
+    },
+    {
+     "bibcode": "2017Natur.551...75S",
+     "year": "2017",
+     "title": "A kilonova as the electromagnetic counterpart to a gravitational-wave source"
+    },
+    {
+     "bibcode": "2016ApJ...833...96L",
+     "year": "2016",
+     "title": "The Hawaii Infrared Parallax Program. II. Young Ultracool Field Dwarfs"
+    },
+    {
+     "bibcode": "2016A&A...595A...1G",
+     "year": "2016",
+     "title": "The Gaia mission"
+    },
+    {
+     "bibcode": "2014ARA&A..52..107M",
+     "year": "2014",
+     "title": "Observational Clues to the Progenitors of Type Ia Supernovae"
+    },
+    {
+     "bibcode": "2014MNRAS.440.1052K",
+     "year": "2014",
+     "title": "The nature of supernovae 2010O and 2010P in Arp 299 - I. Near-infrared and optical evolution"
+    },
+    {
+     "bibcode": "2013MNRAS.431.2050M",
+     "year": "2013",
+     "title": "Supernovae and radio transients in M82"
+    },
+    {
+     "bibcode": "2013arXiv1301.4124A",
+     "year": "2013",
+     "title": "Pathway to the Square Kilometre Array - The German White Paper -"
+    },
+    {
+     "bibcode": "2011PhDT.......190G",
+     "year": "2011",
+     "title": "Cepheids at high angular resolution: circumstellar envelope and pulsation"
+    },
+    {
+     "bibcode": "2011prnw.rept.....N",
+     "year": "2011",
+     "title": "Panel Reports - New Worlds, New Horizons in Astronomy and Astrophysics"
+    }
+   ]
+  },
+  {
+   "query": "abs:\"laser\" AND abs:\"SETI\" AND year:2015-2026",
+   "numFound": 68,
+   "docs": [
+    {
+     "bibcode": "2026arXiv261212114M",
+     "year": "2026",
+     "title": "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere"
+    },
+    {
+     "bibcode": "2026absc.conf20609S",
+     "year": "2026",
+     "title": "Upstream: a Twenty-Year Audit of my Lewis and Clark Experience"
+    },
+    {
+     "bibcode": "2026AAS...24710502N",
+     "year": "2026",
+     "title": "A Search for Infrared Laser Emission with the Hobby-Eberly Telescope"
+    },
+    {
+     "bibcode": "2025arXiv251218903I",
+     "year": "2025",
+     "title": "Optical SETI at ESO in the 2040s"
+    },
+    {
+     "bibcode": "2025nsf....2503728W",
+     "year": "2025",
+     "title": "Conference: The 2025 SETI Symposium"
+    },
+    {
+     "bibcode": "2025arXiv250808628F",
+     "year": "2025",
+     "title": "A 2821 Star Optical SETI Survey using ESO HARPS archival data"
+    },
+    {
+     "bibcode": "2025AAS...24614404E",
+     "year": "2025",
+     "title": "A Review of Extraterrestrial Technosignatures"
+    },
+    {
+     "bibcode": "2025SASS...44...72.",
+     "year": "2025",
+     "title": "Optical SETI \u2500 Theory and Practice A 10 Year Review"
+    },
+    {
+     "bibcode": "2025ApJ...985...60T",
+     "year": "2025",
+     "title": "The Local Galactic Transient Survey Applied to an Optical Search for Directed Intelligence"
+    },
+    {
+     "bibcode": "2024EPSC...17..979H",
+     "year": "2024",
+     "title": "Petrography and geochemistry of the Ribbeck aubrite recovered from asteroid 2024 BX1, the closest analog to Mercury?"
+    },
+    {
+     "bibcode": "2024Parti...7..576T",
+     "year": "2024",
+     "title": "Ultrafast Modulations in Stellar, Solar and Galactic Spectra: Dark Matter and Numerical Ghosts, Stellar Flares and SETI"
+    },
+    {
+     "bibcode": "2024AAS...24310902Y",
+     "year": "2024",
+     "title": "Signal Injection into TESS Light Curves for Technosignature Detection"
+    },
+    {
+     "bibcode": "2024AAS...24335601H",
+     "year": "2024",
+     "title": "Identifying Potential Technosignatures in APOGEE Data Using ALIAS"
+    },
+    {
+     "bibcode": "2024AAS...24335603G",
+     "year": "2024",
+     "title": "Anomaly Detection with TESS: A Search for Megastructures and Non-Spherical Occulters"
+    },
+    {
+     "bibcode": "2024AAS...24315902F",
+     "year": "2024",
+     "title": "A Search for Infrared Laser Emission with the Hobby-Eberly Telescope"
+    },
+    {
+     "bibcode": "2024IJMPD..3341024T",
+     "year": "2024",
+     "title": "Searching for gravitationally amplified interstellar laser signals"
+    },
+    {
+     "bibcode": "2024xrp..prop...31W",
+     "year": "2024",
+     "title": "New Approaches to Laser and Radio Technosignatures"
+    },
+    {
+     "bibcode": "2024AJ....167...20Z",
+     "year": "2024",
+     "title": "The Breakthrough Listen Search for Intelligent Life: Detection and Characterization of Anomalous Transits in Kepler Lightcurves"
+    },
+    {
+     "bibcode": "2023AJ....166...84A",
+     "year": "2023",
+     "title": "A VERITAS/Breakthrough Listen Search for Optical Technosignatures"
+    },
+    {
+     "bibcode": "2023MNRAS.520.2121M",
+     "year": "2023",
+     "title": "A search for transient, monochromatic light from the Galactic plane"
+    },
+    {
+     "bibcode": "2023AJ....165..114Z",
+     "year": "2023",
+     "title": "The Breakthrough Listen Search for Intelligent Life: A Laser Search Pipeline for the Automated Planet Finder"
+    },
+    {
+     "bibcode": "2023AAS...24136306K",
+     "year": "2023",
+     "title": "Searching for Laser Emission Lines with the Automated Planet Finder"
+    },
+    {
+     "bibcode": "2022arXiv221202065S",
+     "year": "2022",
+     "title": "Searching for Intelligent Life in Gravitational Wave Signals Part I: Present Capabilities and Future Horizons"
+    },
+    {
+     "bibcode": "2022EPSC...16.1246G",
+     "year": "2022",
+     "title": "Planetary Geology and Astrobiology research in South America"
+    },
+    {
+     "bibcode": "2022MNRAS.515.3898M",
+     "year": "2022",
+     "title": "A search for monochromatic light towards the Galactic Centre"
+    },
+    {
+     "bibcode": "2022AAS...24023306H",
+     "year": "2022",
+     "title": "Earth Detecting Earth: Human Baselines for Technosignatures"
+    },
+    {
+     "bibcode": "2022absc.conf12901K",
+     "year": "2022",
+     "title": "A Search for Laser Emission Lines with the Automated Planet Finder"
+    },
+    {
+     "bibcode": "2022absc.conf12903Z",
+     "year": "2022",
+     "title": "A New Processing Pipeline for Automated Planet Finder Observations and Derivation of Stellar Properties."
+    },
+    {
+     "bibcode": "2021aoo..confE...4K",
+     "year": "2021",
+     "title": "Search For Laser Emission Lines with the APF"
+    },
+    {
+     "bibcode": "2021AJ....162....1H",
+     "year": "2021",
+     "title": "Searching for Interstellar Quantum Communications"
+    },
+    {
+     "bibcode": "2021JBIS...74...47G",
+     "year": "2021",
+     "title": "Strategies for the Detection of ET Probes Within Our Own Solar System"
+    },
+    {
+     "bibcode": "2021AAS...23735201Z",
+     "year": "2021",
+     "title": "A Search for Laser Signals in Optical Stellar Spectra"
+    },
+    {
+     "bibcode": "2020IJAsB..19..446W",
+     "year": "2020",
+     "title": "Planck frequencies as Schelling points in SETI"
+    },
+    {
+     "bibcode": "2020arXiv200908873J",
+     "year": "2020",
+     "title": "Novel Technosignatures"
+    },
+    {
+     "bibcode": "2020Sci...369.1288C",
+     "year": "2020",
+     "title": "Listen up"
+    },
+    {
+     "bibcode": "2020JBIS...74...15J",
+     "year": "2020",
+     "title": "A Neutrino Beacon"
+    },
+    {
+     "bibcode": "2019ntrs.rept00547L",
+     "year": "2019",
+     "title": "A Roadmap to Interstellar Flight"
+    },
+    {
+     "bibcode": "2019AJ....158..207V",
+     "year": "2019",
+     "title": "Model of the Search for Extraterrestrial Intelligence with Coronagraphic Imaging"
+    },
+    {
+     "bibcode": "2019amos.confE..84S",
+     "year": "2019",
+     "title": "Large Format Cross Strip Readout Image Sensors for High Temporal Resolution Astronomy and Remote Sensing"
+    },
+    {
+     "bibcode": "2019PASP..131g4501B",
+     "year": "2019",
+     "title": "A Proposed Method for a Photon-counting Laser Coherence Detection System to Complement Optical SETI"
+    },
+    {
+     "bibcode": "2019SPIE11002E..2GL",
+     "year": "2019",
+     "title": "Detector characterization of a near-infrared discrete avalanche photodiode 5\u00d75 array for astrophysical observations"
+    },
+    {
+     "bibcode": "2019LNCS11539....3B",
+     "year": "2019",
+     "title": "Nonparametric Approach to Weak Signal Detection in the Search for Extraterrestrial Intelligence (SETI)"
+    },
+    {
+     "bibcode": "2018nova.pres.4401K",
+     "year": "2018",
+     "title": "Selections from 2018: Using Lasers to Talk to ET"
+    },
+    {
+     "bibcode": "2018JApA...39...73H",
+     "year": "2018",
+     "title": "Interstellar communication: The colors of optical SETI"
+    },
+    {
+     "bibcode": "2018JApA...39...74H",
+     "year": "2018",
+     "title": "Interstellar communication: Short pulse duration limits of optical SETI"
+    },
+    {
+     "bibcode": "2018ApJ...867...97C",
+     "year": "2018",
+     "title": "Optical Detection of Lasers with Near-term Technology at Interstellar Distances"
+    },
+    {
+     "bibcode": "2018nsf....1806596E",
+     "year": "2018",
+     "title": "Boosting Algorithmic Efficiency: Numerical Relativity in Dynamical, Curvilinear Coordinates"
+    },
+    {
+     "bibcode": "2018arXiv180901956S",
+     "year": "2018",
+     "title": "Recent Developments at the Boquete Optical SETI Observatory and Owl Observatory"
+    },
+    {
+     "bibcode": "2018cosp...42E3260S",
+     "year": "2018",
+     "title": "An optical search for directed energy signatures in M31"
+    },
+    {
+     "bibcode": "2018stsa.conf...81H",
+     "year": "2018",
+     "title": "CATNIP 3 \u2500 A new device for Optical SETI"
+    },
+    {
+     "bibcode": "2018NewA...60...61N",
+     "year": "2018",
+     "title": "Which colors would extraterrestrial civilizations use to transmit signals?: The ;magic wavelengths; for optical SETI"
+    },
+    {
+     "bibcode": "2018xrp..prop..124H",
+     "year": "2018",
+     "title": "Laboratory measurement of opacities and pressure-induced line broadening parameters at exoplanetary atmospheric conditions"
+    },
+    {
+     "bibcode": "2018AAS...23110401W",
+     "year": "2018",
+     "title": "Novel Optical SETI Observations of Three Exoplanets"
+    },
+    {
+     "bibcode": "2018AAS...23124610V",
+     "year": "2018",
+     "title": "Modeling an Optical and Infrared Search for Extraterrestrial Intelligence Survey with Exoplanet Direct Imaging"
+    },
+    {
+     "bibcode": "2017arXiv171105761H",
+     "year": "2017",
+     "title": "Interstellar communication. III. Optimal frequency to maximize data rate"
+    },
+    {
+     "bibcode": "2017SPIE10401E..0CS",
+     "year": "2017",
+     "title": "The trillion planet survey: an optical search for directed intelligence in M31"
+    },
+    {
+     "bibcode": "2016SPIE.9908E..10M",
+     "year": "2016",
+     "title": "A near-infrared SETI experiment: commissioning, data analysis, and performance results"
+    },
+    {
+     "bibcode": "2016ApJ...825L...5S",
+     "year": "2016",
+     "title": "Optical SETI Observations of the Anomalous Star KIC 8462852"
+    },
+    {
+     "bibcode": "2016AAS...22812004D",
+     "year": "2016",
+     "title": "A near-Infrared SETI Experiment: Alignment and Astrometric precision"
+    },
+    {
+     "bibcode": "2016AAS...22812003T",
+     "year": "2016",
+     "title": "A near-infrared SETI experiment: A multi-time resolution data analysis"
+    },
+    {
+     "bibcode": "2016MNRAS.459.1233K",
+     "year": "2016",
+     "title": "A cloaking device for transiting planets"
+    },
+    {
+     "bibcode": "2016Reach...1...20L",
+     "year": "2016",
+     "title": "The search for directed intelligence"
+    },
+    {
+     "bibcode": "2016JBIS...69..271W",
+     "year": "2016",
+     "title": "Will 'Breakthrough Initiatives' Break The Silence?"
+    },
+    {
+     "bibcode": "2016IEEES..53a..41S",
+     "year": "2016",
+     "title": "$100 Million SETI Initiative Starts Listening for E.T.: Armed with New Gear, Astronomers Seekradio and Laser Signals from Other Worlds"
+    },
+    {
+     "bibcode": "2016JBIS...69...40L",
+     "year": "2016",
+     "title": "A Roadmap to Interstellar Flight"
+    },
+    {
+     "bibcode": "2015PASP..127..540T",
+     "year": "2015",
+     "title": "A Search for Optical Laser Emission Using Keck HIRES"
+    },
+    {
+     "bibcode": "2015JBIS...68..172L",
+     "year": "2015",
+     "title": "Directed Energy for Relativistic Propulsion and Interstellar Communications"
+    },
+    {
+     "bibcode": "2015PhDT.......567K",
+     "year": "2015",
+     "title": "Stellar Temporal Intensity Interferometry"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "independence": {
+  "per_ccd_q": 0.000797117372049442,
+  "expected_doubles": 3.55390257666489,
+  "expected_triples": 0.0009450458065734213,
+  "observed_doubles": 44,
+  "observed_triples": 14
+ },
+ "split_test": {
+  "tuning": [
+   11,
+   4542,
+   24.2184059885513
+  ],
+  "confirmatory": [
+   47,
+   39570,
+   11.8776851149861
+  ],
+  "p_one_sided": 0.032922856501728694,
+  "p_two_sided": 0.06584571300345739
+ },
+ "repeats": {
+  "rate_per_transit": 3.108436188628483e-05,
+  "stars": [
+   {
+    "source_id": "3314312226646863488",
+    "hits": 3,
+    "transits": 8,
+    "p_single": 1.6817571069979884e-12,
+    "p_lee": 7.418566950389526e-08
+   },
+   {
+    "source_id": "5986986880825986048",
+    "hits": 2,
+    "transits": 18,
+    "p_single": 1.4778533739229352e-07,
+    "p_lee": 0.006519106803048852
+   }
+  ]
+ },
+ "reliability_cut": {
+  "stars_fetched": 44112,
+  "stars_pass": {
+   "tuning": 3473,
+   "confirmatory": 30143
+  },
+  "hits_pass": {
+   "tuning": 9,
+   "confirmatory": 31
+  },
+  "rate_per_1e4": {
+   "tuning": 25.91419522027066,
+   "confirmatory": 10.284311448760906
+  },
+  "hits_fail": 18,
+  "stars_fail": 10496,
+  "rate_fail_per_1e4": 17.149390243902438,
+  "split_p_one_sided": 0.018848614234662536
+ },
+ "triples": [
+  {
+   "source_id": "1583516203942155008",
+   "transit_id": "75855602479559324",
+   "split": "confirmatory",
+   "ruwe": "0.98918575",
+   "unreliable": "false",
+   "bp_rp": "3.0231838",
+   "G": "15.14346",
+   "n_transits": 53,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    15.64,
+    14.830276,
+    "1583516307021369856"
+   ],
+   "n_within_5as": 0,
+   "brightest_dG": -0.3131839999999997,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "1784632308185743616",
+   "transit_id": "121844039169393108",
+   "split": "confirmatory",
+   "ruwe": "0.9731166",
+   "unreliable": "false",
+   "bp_rp": "2.9313307",
+   "G": "14.691009",
+   "n_transits": 47,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    23.68,
+    20.71101,
+    "1784632205105899648"
+   ],
+   "n_within_5as": 0,
+   "brightest_dG": 2.1206960000000006,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "429560093266762496",
+   "transit_id": "67195341937886140",
+   "split": "tuning",
+   "ruwe": "21.334997",
+   "unreliable": "true",
+   "bp_rp": "1.2732029",
+   "G": "18.856539",
+   "n_transits": 5,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    5.45,
+    6.225796,
+    "429560093262882688"
+   ],
+   "n_within_5as": 0,
+   "brightest_dG": -12.630743000000002,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "2281333902896842752",
+   "transit_id": "68905255303009504",
+   "split": "confirmatory",
+   "ruwe": "6.055594",
+   "unreliable": "false",
+   "bp_rp": "3.036171",
+   "G": "14.334281",
+   "n_transits": 46,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    13.02,
+    20.10201,
+    "2281333898599741952"
+   ],
+   "n_within_5as": 0,
+   "brightest_dG": 1.6286319999999996,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "3314312226646863488",
+   "transit_id": "119934089588139936",
+   "split": "confirmatory",
+   "ruwe": "32.2923",
+   "unreliable": "true",
+   "bp_rp": "2.2203608",
+   "G": "17.507467",
+   "n_transits": 8,
+   "hits_on_star": 3,
+   "nearest_neighbour": [
+    1.05,
+    17.108786,
+    "3314312226648633216"
+   ],
+   "n_within_5as": 1,
+   "brightest_dG": -4.802608999999999,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "3314312226646863488",
+   "transit_id": "28471847825589987",
+   "split": "confirmatory",
+   "ruwe": "32.2923",
+   "unreliable": "true",
+   "bp_rp": "2.2203608",
+   "G": "17.507467",
+   "n_transits": 8,
+   "hits_on_star": 3,
+   "nearest_neighbour": [
+    1.05,
+    17.108786,
+    "3314312226648633216"
+   ],
+   "n_within_5as": 1,
+   "brightest_dG": -4.802608999999999,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "3137517697572611072",
+   "transit_id": "18072089772611214",
+   "split": "confirmatory",
+   "ruwe": "1.1043485",
+   "unreliable": "false",
+   "bp_rp": "2.9055824",
+   "G": "13.891726",
+   "n_transits": 39,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    19.1,
+    18.13072,
+    "3137523573087869952"
+   ],
+   "n_within_5as": 0,
+   "brightest_dG": 4.238994,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "3366672379112835328",
+   "transit_id": "38855810486789888",
+   "split": "tuning",
+   "ruwe": "1.0095057",
+   "unreliable": "false",
+   "bp_rp": "0.87132645",
+   "G": "17.056705",
+   "n_transits": 19,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    2.06,
+    19.782179,
+    "3366672379110851072"
+   ],
+   "n_within_5as": 1,
+   "brightest_dG": 0.5037099999999981,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "3856441724806819584",
+   "transit_id": "74636525330133323",
+   "split": "confirmatory",
+   "ruwe": "37.047516",
+   "unreliable": "true",
+   "bp_rp": "",
+   "G": "16.679718",
+   "n_transits": 7,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    0.49,
+    17.593716,
+    "3856441724806819456"
+   ],
+   "n_within_5as": 2,
+   "brightest_dG": -10.2979445,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "4153160811791940352",
+   "transit_id": "28091970281039713",
+   "split": "confirmatory",
+   "ruwe": "62.53918",
+   "unreliable": "true",
+   "bp_rp": "1.877389",
+   "G": "16.832745",
+   "n_transits": 11,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    0.34,
+    16.773468,
+    "4153160811784704128"
+   ],
+   "n_within_5as": 1,
+   "brightest_dG": -1.8133609999999987,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "4321894992937982720",
+   "transit_id": "73784331122275319",
+   "split": "confirmatory",
+   "ruwe": "5.770578",
+   "unreliable": "true",
+   "bp_rp": "",
+   "G": "18.176416",
+   "n_transits": 3,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    3.61,
+    7.0699086,
+    "4321894992948329984"
+   ],
+   "n_within_5as": 2,
+   "brightest_dG": -11.1065074,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "6081074324168964096",
+   "transit_id": "38905420170192724",
+   "split": "confirmatory",
+   "ruwe": "",
+   "unreliable": "",
+   "bp_rp": "2.936163",
+   "G": "14.616803",
+   "n_transits": 80,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    0.44,
+    17.244177,
+    "6081074324168963968"
+   ],
+   "n_within_5as": 1,
+   "brightest_dG": -0.3239560000000008,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "4158047591228795008",
+   "transit_id": "19630936077255890",
+   "split": "tuning",
+   "ruwe": "1.0329006",
+   "unreliable": "false",
+   "bp_rp": "3.0736513",
+   "G": "14.568589",
+   "n_transits": 22,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    5.02,
+    20.917957,
+    "4158047591209063936"
+   ],
+   "n_within_5as": 0,
+   "brightest_dG": 1.0748880000000014,
+   "epoch_spectrum": false
+  },
+  {
+   "source_id": "4795998874875662208",
+   "transit_id": "35888151826035881",
+   "split": "confirmatory",
+   "ruwe": "102.69447",
+   "unreliable": "true",
+   "bp_rp": "",
+   "G": "19.143131",
+   "n_transits": 4,
+   "hits_on_star": 1,
+   "nearest_neighbour": [
+    2.84,
+    18.654701,
+    "4795998874876044800"
+   ],
+   "n_within_5as": 7,
+   "brightest_dG": -11.9807403,
+   "epoch_spectrum": false
+  }
+ ]
+}
